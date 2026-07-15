@@ -1,0 +1,8 @@
+RESUMO EXECUTIVO — Analytics de Despesas Corporativas (2025)
+
+- Total de transações analisadas: 2.189
+- Gasto total no período: R$ 1.867.902,62
+- Ticket médio por transação: R$ 853,31
+- Categoria com maior gasto: Passagem Aérea (R$ 894.694,10)
+- Departamento com maior gasto: Operações (R$ 409.453,36)
+- Lançamentos sinalizados para auditoria: 14 (R$ 656.962,40 em valor total)
